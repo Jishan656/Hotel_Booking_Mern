@@ -1,0 +1,4 @@
+git init 
+git add .
+git commit -m "Inital Commit"
+mongodb+srv://jishanmo06_db_user:1TQq86F0zuAGl5ts@cluster0.tt5xdhr.mongodb.net/
