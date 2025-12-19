@@ -32,6 +32,9 @@ async function updateHotel(req, res) {
         if (typeof data.policies == "string") {
             data.policies = JSON.parse(data.policies);
         }
+        if(!(typeof(data.star_rating) == "number")){
+            data.star_rating = 3;
+        }
         const oldHotel = await Hotel.findById(hotelId);
         if (!oldHotel) {
             res.status(404).send({ success: false, message: "Hotel Not Found" });

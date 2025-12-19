@@ -1,3 +1,5 @@
+import img1 from "./hotel1.jpg";
+import img2 from "./hotel2.png"
 const hotels = [
   {
     id: 1,
@@ -11,7 +13,7 @@ const hotels = [
     price: 42000,
     star_rating: 5,
     amenities: { wifi: true, pool: true, ac: true, restaurant: true },
-    images: ["http://localhost:5173/src/assets/hotel1.jpg",
+    images: ["img1",
       "http://localhost:5173/src/assets/hotel1.jpg",
       "http://localhost:5173/src/assets/hotel1.jpg",
       "http://localhost:5173/src/assets/hotel1.jpg",
@@ -28,15 +30,15 @@ const hotels = [
 
     rooms: [
       {
-        id: 1,
-        hotel_id: 1,
+        id: 2,
+        hotel_id: 2,
         name: "Deluxe Room",
         description: "Mountain view deluxe room with private balcony.",
         base_price: 14000,
         capacity: 2,
         size_sqft: 350,
         bed_type: { King: 1, Queen: 0, Twin: 0 },
-        image: "http://localhost:5173/src/assets/hotel1.jpg",
+        image: "img2",
         is_available: true,
         created_at: new Date(),
         updated_at: new Date()

@@ -1,11 +1,12 @@
 import { useContext, useState } from "react";
 import "./Login.css";
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import api from "../api/api";
 import { UserDataContext } from "../context/UserContext"
 function Login() {
     const [data, setData] = useState({ email: "", password: "" });
     const { setUser } = useContext(UserDataContext);
+    const navigate=useNavigate();
     function handleChange(e) {
         const label = e.target.name;
         let value;
@@ -25,6 +26,8 @@ function Login() {
                 console.log(res.data);
                 setUser(res?.data?.data)
                 alert("User Login Successfully");
+                navigate("/");
+
             }
             else {
                 alert(res.data.message);
